@@ -89,6 +89,20 @@ const projectsData = [
     ],
     tags: ["Flutter", "Mobile", "GPS", "REST API"],
     github: "https://github.com/umarfakhr4y"
+  },
+  {
+    id: 'portal-rw-08',
+    title: "Portal Warga RW 08",
+    description: "Portal Digital Warga berbasis PWA untuk RW 08 Pondok Kopi. Memfasilitasi layanan pengajuan surat mandiri, pengaduan lingkungan, galeri kegiatan, informasi UMKM warga, kontak darurat, serta dashboard admin pengurus RW.",
+    image: "/images/app-6/cover-rw08.png",
+    gallery: [
+      "/images/app-6/app-6-1.png",
+      "/images/app-6/app-6-2.png",
+      "/images/app-6/app-6-3.jpg",
+      "/images/app-6/app-6-4.jpg"
+    ],
+    tags: ["Mobile", "Web", "PWA", "Next.js", "Supabase", "Vercel"],
+    github: "https://github.com/umarfakhr4y"
   }
 ];
 
